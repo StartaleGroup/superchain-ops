@@ -20,7 +20,13 @@ cache/
 .DS_Store
 .idea/
 
-# ignore unwanted output from presigning runbooks
+# Local environment files may contain credentials or deployment configuration.
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Ignore unwanted output from presigning runbooks
 tmp-*.json
 draft*signer*.json
 ready-*
